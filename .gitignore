@@ -1,0 +1,2 @@
+# Project exclude paths
+/gerenciador-tarefas/${project.build.directory}/classes/
